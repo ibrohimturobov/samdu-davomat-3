@@ -1,0 +1,7 @@
+data/*.sqlite
+screenshots/
+3-Mustaqil_ish_Hisobot_Turobov_Ibrohim.docx
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
