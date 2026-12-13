@@ -1,6 +1,7 @@
 # SamDU SI va RT fakulteti davomat tizimi (3-mustaqil ish)
 
 **Talaba:** Turobov Ibrohim (`ibrohimturobov2005@gmail.com`)  
+**Onlayn sayt (HTTPS):** https://samdu-davomat.onrender.com  
 **Universitet:** Sharof Rashidov nomidagi Samarqand davlat universiteti, Sun'iy intellekt va raqamli texnologiyalar fakulteti  
 **Texnologiyalar:** PHP 8.3, PDO (SQLite / MySQL), HTML5, CSS3, JavaScript (ES6), AJAX (Fetch API)
 
